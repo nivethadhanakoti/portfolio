@@ -242,7 +242,7 @@ function Home({ setActive }) {
           <span>Data Science &amp; AI Enthusiast</span>
         </div>
         <p className="home-tagline">
-          Senior @ SSN College of Engineering &nbsp;|&nbsp; Trainee @ Tata Elxsi &nbsp;|&nbsp; Ex-SDE Intern @ Agaram
+          MSCS @USC &nbsp;|&nbsp; Researcher @CMU &nbsp;|&nbsp; B.E. @ SSNCE &nbsp;|&nbsp; Trainee @ Tata Elxsi &nbsp;|&nbsp; Ex-SDE Intern @ Agaram
         </p>
         <div className="home-cta">
           <button className="cta-primary" onClick={() => setActive("Projects")}>View My Work</button>
