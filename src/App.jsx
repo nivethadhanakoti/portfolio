@@ -29,10 +29,17 @@ const SKILLS = [
 
 const EDUCATION = [
   {
+    title: "Master of Science in Computer Science",
+    org: "University of Southern California",
+    date: "2026 - 2028",
+    score: "CGPA: 4.0 / 4.0",
+    desc: "Pursuing a M.S in Computer Science at one of top schools at the US with a focus on Data Science, Machine Learning, and Artificial Intelligence. Engaged in advanced coursework and research projects to deepen expertise in data driven solutions.",
+  },
+  {
     title: "Bachelor of Engineering - Computer Science & Engineering",
     org: "SSN College of Engineering",
     date: "2022 - 2026",
-    score: "CGPA: 9.0",
+    score: "CGPA: 9.036 / 10.0",
     desc: "Pursuing a B.E. in Computer Science at one of Tamil Nadu's premier engineering institutions, exploring full-stack development, data science, machine learning, and AI through coursework and hands-on projects.",
   },
   {
@@ -53,26 +60,38 @@ const EDUCATION = [
 
 const EXPERIENCE = [
   {
-    title: "Trainee - Tata Elxsi",
+    title: "Software Engineering Intern - S3D Carnegie Mellon University",
     org: "Full-Time Internship",
     date: "Jan 2026 - Jun 2026",
-    desc: "Contributed to the design and implementation of responsive web applications using Angular framework, integrated with .NET Core backend services.",
+    desc: "Selected as one of 15 engineers contributing to Meerkat, a next-generation distributed reactive programming language developed by CMU S3D, engineering Rust compiler/runtime infrastructure spanning reactive execution, distributed systems, and language semantics, while contributing 4K+ lines of production-grade code. Architected Meerkat’s event-driven networking and distributed transaction framework using Tokio and 2PC, reducing polling latency by 90% (100 ms → 10 ms) while enabling atomic cross-node execution. Built Meerkat’s interactive REPL and push-based reactive execution engine, eliminating topology-wide dependency scans and validating functionality through 85+ automated tests, improving developer productivity by 30%.",
   },
   {
-    title: "Summer Intern - Agaram Infotech",
-    org: "Software Development Internship",
-    date: "May 2025 - Jul 2025",
-    desc: "Involved in the Complaint Management System, catering to client-specific business, and worked with senior developers. Participated in code reviews and testing to ensure the standard and bug-free delivery.",
+    title: "AI Intern - Tata Elxsi",
+    org: "Chennai, India",
+    date: "Jan 2026 - Jun 2026",
+    desc: "Developed LLM-powered AI agents for DevStudio.ai using Retrieval-Augmented Generation (RAG), tool calling, and multi-agent orchestration to automate engineering workflows, reducing manual effort by 60%. Built automated evaluation pipelines for DevStudio.ai to benchmark prompt quality, retrieval effectiveness, and response accuracy, improving LLM performance by 25% through iterative prompt optimization and systematic testing.",
   },
   {
-    title: "Software Development Engineer Intern - Agaram Infotech",
-    org: "Software Development Internship",
+    title: "Summer Intern (Software Engineering Intern) - Agaram Infotech",
+    org: "Chennai, India",
+    date: "May 2025 - July 2025",
+    desc: "Engineered features for a client-facing Complaint Management System using Angular, ASP.NET Core, and SQL Server, reducing page response latency by 25% through frontend rendering and backend query optimizations. Resolved 50+ production issues, optimized REST APIs and SQL queries, and participated in Agile code reviews using Git, improving application stability and reducing recurring production incidents.",
+  },
+  {
+    title: "Software Engineering Intern - Agaram Infotech",
+    org: "Chennai, India",
     date: "Aug 2024 - Jan 2025",
     desc: "Implemented responsive web applications using Angular, integrating with backend services built on .NET Core. Collaborated with team members to optimize and ensure seamless data flow between frontend and backend systems.",
   },
 ];
 
 const ROLES = [
+  {
+    title: "Treasurer in USC GRIDS (Graduates Rising in Data Science)",
+    org: "University of Southern California",
+    date: "Aug 2026 - Present",
+    desc: "Manage financial planning, budgeting, expense tracking, and reimbursements while ensuring transparent and efficient use of GRIDS' funds.",
+  },
   {
     title: "Technical Head in ACM-W Student Chapter",
     org: "SSN College of Engineering",
@@ -242,7 +261,7 @@ function Home({ setActive }) {
           <span>Data Science &amp; AI Enthusiast</span>
         </div>
         <p className="home-tagline">
-          MSCS @USC &nbsp;|&nbsp; Researcher @CMU &nbsp;|&nbsp; B.E. @ SSNCE &nbsp;|&nbsp; Trainee @ Tata Elxsi &nbsp;|&nbsp; Ex-SDE Intern @ Agaram
+          MSCS(DS) @USC &nbsp;|&nbsp; Researcher @CMU &nbsp;|&nbsp; B.E. @ SSNCE &nbsp;|&nbsp; Trainee @ Tata Elxsi &nbsp;|&nbsp; Ex-SDE Intern @ Agaram
         </p>
         <div className="home-cta">
           <button className="cta-primary" onClick={() => setActive("Projects")}>View My Work</button>
